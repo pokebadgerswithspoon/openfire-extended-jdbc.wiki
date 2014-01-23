@@ -1,4 +1,6 @@
-Extension to [http://www.igniterealtime.org/builds/openfire/docs/latest/documentation/javadoc/org/jivesoftware/openfire/auth/JDBCAuthProvider.html JDBCAuthProvider] to handle password checks on DB side.
+== About ==
+
+This is an extension to [http://www.igniterealtime.org/builds/openfire/docs/latest/documentation/javadoc/org/jivesoftware/openfire/auth/JDBCAuthProvider.html JDBCAuthProvider] to handle password checks on DB side.
 Can come in handy if password is handled by mysql's [http://dev.mysql.com/doc/refman/5.0/en/encryption-functions.html#function_password PASSWORD(...)] function. Or if you have [https://www.google.ru/search?q=dovecot+postfix dovecot installed] and would like to authenticate [http://www.igniterealtime.org/projects/openfire Openfire] users against it.
 
 == Basic use ==

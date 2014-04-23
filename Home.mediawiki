@@ -12,6 +12,10 @@ Can come in handy if password is handled by mysql's [http://dev.mysql.com/doc/re
 !property name
 !value
 |-
+|provider.auth.className
+|io.github.pokebadgerswithspoon.openfire.auth.ExtendedJdbcAuthProvider
+|-
+|-
 |jdbcProvider.driver
 |com.mysql.jdbc.Driver
 |-

@@ -59,3 +59,14 @@ If you'd like connect dovecot users to openfire
 |jdbcUserProvider.usernameField
 |SUBSTRING_INDEX(u.username, "@", 1)
 |}
+
+== Note on admin ==
+
+Openfire assumes 'admin' to be the name of admin account. So it should exist in postfix. If it does not then a change to conf/openfire.xml is needed:
+
+ <admin>
+    <authorizedUsernames>INSERT-USERNAME-HERE</authorizedUsernames>
+    <!-- <authorizedJIDs></authorizedJIDs> -->
+  </admin>
+
+to be added after <adminConsole/>

@@ -15,6 +15,8 @@ Can come in handy if password is handled by mysql's [http://dev.mysql.com/doc/re
 |provider.auth.className
 |io.github.pokebadgerswithspoon.openfire.auth.ExtendedJdbcAuthProvider
 |-
+|provider.user.className
+|org.jivesoftware.openfire.user.JDBCUserProvider
 |-
 |jdbcProvider.driver
 |com.mysql.jdbc.Driver
